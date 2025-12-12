@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Online Registration Form</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+<div class="container">
+<h2>Online Registration Form</h2>
+<form id="regForm" method="POST" action="submit.php">
+<label>Name:</label>
+<input type="text" name="name" required>
+
+
+<label>Email:</label>
+<input type="email" name="email" required>
+
+
+<label>Phone:</label>
+<input type="text" name="phone" required>
+
+
+<label>Course:</label>
+<select name="course" required>
+<option value="">Select Course</option>
+<option>Web Development</option>
+<option>Data Science</option>
+<option>Cyber Security</option>
+</select>
+
+
+<button type="submit">Submit</button>
+</form>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

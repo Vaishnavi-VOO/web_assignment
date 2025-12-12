@@ -1,0 +1,145 @@
+/* Background Gradients */
+.gradient-bg {
+    background: linear-gradient(135deg, #ff9ff3, #8553ea, #58c9e2);
+    background-size: 400% 400%;
+    animation: gradientMove 10s infinite;
+}
+
+.section-bg {
+    background: linear-gradient(120deg, #74d9f0, #74acfb);
+    min-height: 100vh;
+    padding-bottom: 50px;
+    animation: gradientMove 12s infinite;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* NAVBAR */
+.navbar {
+    position: sticky;
+    top: 0;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: yellow;
+    transform: scale(1.1);
+}
+
+/* HERO SECTION */
+.hero-container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.hero-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0px 0px 20px white;
+}
+
+.hero-title {
+    color: white;
+    font-size: 42px;
+    margin-top: 20px;
+}
+
+.highlight-text {
+    color: yellow;
+}
+
+.hero-sub {
+    color: #ededed;
+    font-size: 20px;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #ffdd59;
+    color: black;
+    border: none;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.btn:hover {
+    transform: scale(1.2);
+    background: white;
+}
+
+/* PAGES */
+.page-title {
+    text-align: center;
+    margin-top: 40px;
+    color: white;
+    font-size: 38px;
+}
+
+/* CARD */
+.card {
+    width: 60%;
+    margin: auto;
+    margin-top: 30px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 20px black;
+}
+
+.profile-img {
+    width: 120px;
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+}
+
+/* BIO TABLE */
+.bio-table {
+    width: 60%;
+    margin: auto;
+    margin-top: 30px;
+    background: white;
+    border-collapse: collapse;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.bio-table th, .bio-table td {
+    padding: 15px;
+    border: 1px solid black;
+}
+
+.bio-table th {
+    background: whitesmoke;
+}
+
+.bio-table td {
+    background: whitesmoke;
+}
